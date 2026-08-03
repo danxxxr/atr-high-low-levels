@@ -1,6 +1,6 @@
 # ATR High-Low Levels
 
-A MetaTrader 4 indicator that plots two daily levels derived from the current day's range and the previous day's ATR(20). Both lines turn red together as soon as price breaks out of the range.
+An indicator for MetaTrader 4 and MetaTrader 5 that plots two daily levels derived from the current day's range and the previous day's ATR(20). Both lines turn red together as soon as price breaks out of the range.
 
 ## Features
 
@@ -9,6 +9,7 @@ A MetaTrader 4 indicator that plots two daily levels derived from the current da
 - Both lines switch color live (Orange ↔ Red) depending on whether price is currently inside or outside the range
 - Price and ATR labels attached to each line, offset a few bars ahead of the current bar
 - Only draws on H1 and lower timeframes (configurable)
+- Available for both MT4 (`ATR High-Low Levels.mq4`) and MT5 (`ATR High-Low Levels.mq5`)
 
 ## Preview
 
@@ -40,7 +41,7 @@ The first value is the level's price (4 decimal places); `D ATR` is the previous
 | `ATRPeriod` | 20 | ATR period |
 | `NormalColor` | Orange | Line color while price is inside the range |
 | `CrossedColor` | Red | Line color while price is outside the range |
-| `MaxPeriodToDisplay` | PERIOD_H1 | Highest timeframe the indicator draws on |
+| `MaxPeriodToDisplay` | H1 | Highest timeframe the indicator draws on |
 | `LabelFont` | Arial | Label font |
 | `LabelFontSize` | 8 | Label font size |
 | `DATRLabelText` | "D ATR:" | Text shown before the ATR value in the label |
@@ -48,7 +49,13 @@ The first value is the level's price (4 decimal places); `D ATR` is the previous
 
 ## Installation
 
+**MT4**
 1. Copy `ATR High-Low Levels.mq4` into the `MQL4/Indicators` folder of your MetaTrader 4 terminal.
+2. Restart the terminal, or right-click **Indicators** in the Navigator and select **Refresh**.
+3. Drag the indicator onto a chart.
+
+**MT5**
+1. Copy `ATR High-Low Levels.mq5` into the `MQL5/Indicators` folder of your MetaTrader 5 terminal.
 2. Restart the terminal, or right-click **Indicators** in the Navigator and select **Refresh**.
 3. Drag the indicator onto a chart.
 
