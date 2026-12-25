@@ -1,6 +1,6 @@
 //+------------------------------------------------------------------+
 //|                                       ATR High-Low Levels.mq4    |
-//|                                              Copyright, Daniyar T.|
+//|                                         Copyright, Daniyar T.    |
 //|                                    https://github.com/danxxxr    |
 //+------------------------------------------------------------------+
 #property copyright "Daniyar T."
